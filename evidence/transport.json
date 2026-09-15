@@ -1,0 +1,135 @@
+{
+  "date": "2026-09-15",
+  "native_routes": {
+    "local_native": {
+      "initialize": {
+        "method": "initialize",
+        "headers_ms": 58.9,
+        "complete_ms": 58.9,
+        "response_bytes": 209,
+        "content_type": "application/json"
+      },
+      "tools_list": {
+        "method": "tools/list",
+        "headers_ms": 58.8,
+        "complete_ms": 58.8,
+        "response_bytes": 38446,
+        "content_type": "application/json"
+      },
+      "observations": [
+        {
+          "method": "tools/call",
+          "headers_ms": 406.4,
+          "complete_ms": 406.4,
+          "response_bytes": 14222,
+          "content_type": "application/json",
+          "include_screenshot": false,
+          "text_characters": 13401,
+          "image_count": 0
+        },
+        {
+          "method": "tools/call",
+          "headers_ms": 583.9,
+          "complete_ms": 584.0,
+          "response_bytes": 14222,
+          "content_type": "application/json",
+          "include_screenshot": false,
+          "text_characters": 13401,
+          "image_count": 0
+        },
+        {
+          "method": "tools/call",
+          "headers_ms": 766.7,
+          "complete_ms": 766.8,
+          "response_bytes": 126686,
+          "content_type": "application/json",
+          "include_screenshot": true,
+          "text_characters": 13529,
+          "image_count": 1
+        },
+        {
+          "method": "tools/call",
+          "headers_ms": 568.4,
+          "complete_ms": 583.1,
+          "response_bytes": 126654,
+          "content_type": "application/json",
+          "include_screenshot": true,
+          "text_characters": 13529,
+          "image_count": 1
+        }
+      ],
+      "median_observation_ms": 583.5
+    },
+    "public_phone_tunnel": {
+      "initialize": {
+        "method": "initialize",
+        "headers_ms": 324.6,
+        "complete_ms": 324.6,
+        "response_bytes": 209,
+        "content_type": "application/json"
+      },
+      "tools_list": {
+        "method": "tools/list",
+        "headers_ms": 63.7,
+        "complete_ms": 67.3,
+        "response_bytes": 38446,
+        "content_type": "application/json"
+      },
+      "observations": [
+        {
+          "method": "tools/call",
+          "headers_ms": 545.2,
+          "complete_ms": 546.1,
+          "response_bytes": 14222,
+          "content_type": "application/json",
+          "include_screenshot": false,
+          "text_characters": 13401,
+          "image_count": 0
+        },
+        {
+          "method": "tools/call",
+          "headers_ms": 798.2,
+          "complete_ms": 798.9,
+          "response_bytes": 14224,
+          "content_type": "application/json",
+          "include_screenshot": false,
+          "text_characters": 13403,
+          "image_count": 0
+        },
+        {
+          "method": "tools/call",
+          "headers_ms": 754.1,
+          "complete_ms": 772.2,
+          "response_bytes": 126686,
+          "content_type": "application/json",
+          "include_screenshot": true,
+          "text_characters": 13529,
+          "image_count": 1
+        },
+        {
+          "method": "tools/call",
+          "headers_ms": 848.7,
+          "complete_ms": 944.7,
+          "response_bytes": 126654,
+          "content_type": "application/json",
+          "include_screenshot": true,
+          "text_characters": 13529,
+          "image_count": 1
+        }
+      ],
+      "median_observation_ms": 785.5
+    }
+  },
+  "viewer": {
+    "status": 200,
+    "elapsed_ms": 542.7,
+    "bytes": 72635,
+    "content_type": "image/jpeg"
+  },
+  "limitations": [
+    "Developer-origin measurements, not model-task duration.",
+    "The public phone tunnel samples bypass gateway OAuth/Durable Objects.",
+    "The separate viewer sample uses its own authenticated cookie route; it is not the MCP OAuth route.",
+    "No private destination or credentials are published."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "phone-use-gateway-local",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-14",
+  "compatibility_flags": ["nodejs_compat"],
+  "send_metrics": false,
+  "vars": {
+    "PUBLIC_ORIGIN": "http://127.0.0.1:8787",
+    "PROVISIONER_MODE": "local",
+    "PAIRING_TTL_SECONDS": "300",
+    "PAIRING_ANDROID_PACKAGE": "com.danielealbano.androidremotecontrolmcp.foss.debug",
+    "FORWARD_TIMEOUT_MS": "0",
+    "LOCAL_PROVISIONING_JSON": "[]",
+    "PHONE_VIEWER_JSON": "",
+    "MANAGED_ACCOUNT_ID": "",
+    "MANAGED_ZONE_ID": "",
+    "MANAGED_ZONE_DOMAIN": "",
+    "MANAGED_TUNNEL_PREFIX": "phone-use",
+    "MANAGED_DEVICE_CAPACITY": "0",
+    "MANAGED_ENROLLMENT_TICKETS_JSON": "[]",
+    "CLOUDFLARE_API_ORIGIN": "https://api.cloudflare.com"
+  },
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "local-oauth-only" }],
+  "durable_objects": {
+    "bindings": [
+      { "name": "DEVICES", "class_name": "DeviceState" },
+      { "name": "PAIRINGS", "class_name": "PairingState" },
+      { "name": "ENROLLMENTS", "class_name": "EnrollmentLedger" },
+      { "name": "PROVISIONING", "class_name": "ProvisioningState" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["DeviceState", "PairingState"] },
+    { "tag": "v2", "new_sqlite_classes": ["EnrollmentLedger", "ProvisioningState"] }
+  ],
+  "observability": { "enabled": false },
+  "dev": { "ip": "127.0.0.1", "port": 8787, "inspector_port": 0 }
+}

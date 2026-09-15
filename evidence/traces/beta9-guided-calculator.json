@@ -1,0 +1,75 @@
+{
+  "experiment": "beta9-guided-calculator",
+  "date": "2026-09-15",
+  "model": "Astra",
+  "effort": "Light",
+  "speed": "Standard",
+  "ui_displayed_seconds": 28,
+  "boundary": "Relative to Send; explicitly guided follow-up, one group with eight children. No competing operator MCP calls.",
+  "outcome": {
+    "reported": 126,
+    "observed": 126,
+    "passed": true
+  },
+  "records": [
+    {
+      "tool": "run_actions",
+      "start_ms": 16814,
+      "end_ms": 18647,
+      "duration_ms": 1833
+    },
+    {
+      "tool": "open_app",
+      "start_ms": 16886,
+      "end_ms": 16899,
+      "duration_ms": 13
+    },
+    {
+      "tool": "tap",
+      "start_ms": 16904,
+      "end_ms": 17190,
+      "duration_ms": 286
+    },
+    {
+      "tool": "tap",
+      "start_ms": 17191,
+      "end_ms": 17671,
+      "duration_ms": 480
+    },
+    {
+      "tool": "tap",
+      "start_ms": 17672,
+      "end_ms": 17757,
+      "duration_ms": 85
+    },
+    {
+      "tool": "tap",
+      "start_ms": 17758,
+      "end_ms": 18055,
+      "duration_ms": 297
+    },
+    {
+      "tool": "tap",
+      "start_ms": 18061,
+      "end_ms": 18250,
+      "duration_ms": 189
+    },
+    {
+      "tool": "tap",
+      "start_ms": 18251,
+      "end_ms": 18452,
+      "duration_ms": 201
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 18452,
+      "end_ms": 18646,
+      "duration_ms": 194
+    }
+  ],
+  "native_union_ms": 1833,
+  "top_level_calls": 1,
+  "inter_call_gaps_ms": [],
+  "median_gap_ms": null,
+  "limitation": "Single exploratory run. Native log intervals do not separate inference, host dispatch/review, gateway, browser or network delays."
+}

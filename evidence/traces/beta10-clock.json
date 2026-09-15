@@ -1,0 +1,118 @@
+{
+  "experiment": "beta10-clock",
+  "date": "2026-09-15",
+  "model": "Astra",
+  "effort": "Light",
+  "speed": "Standard",
+  "ui_displayed_seconds": 79,
+  "boundary": "Relative to Send; fresh native Work task after APK update and operator route update. No competing operator MCP calls.",
+  "outcome": {
+    "reported": 13.69,
+    "observed": 13.69,
+    "paused": true,
+    "passed": true
+  },
+  "records": [
+    {
+      "tool": "list_apps",
+      "start_ms": 11389,
+      "end_ms": 11887,
+      "duration_ms": 498
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 21603,
+      "end_ms": 25772,
+      "duration_ms": 4169
+    },
+    {
+      "tool": "open_app",
+      "start_ms": 21603,
+      "end_ms": 21785,
+      "duration_ms": 182
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 21786,
+      "end_ms": 25770,
+      "duration_ms": 3984
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 38335,
+      "end_ms": 38367,
+      "duration_ms": 32
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 47696,
+      "end_ms": 48677,
+      "duration_ms": 981
+    },
+    {
+      "tool": "click_node",
+      "start_ms": 47696,
+      "end_ms": 47797,
+      "duration_ms": 101
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 47798,
+      "end_ms": 48676,
+      "duration_ms": 878
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 58426,
+      "end_ms": 61571,
+      "duration_ms": 3145
+    },
+    {
+      "tool": "click_node",
+      "start_ms": 58427,
+      "end_ms": 58532,
+      "duration_ms": 105
+    },
+    {
+      "tool": "wait_for_node",
+      "start_ms": 58533,
+      "end_ms": 60520,
+      "duration_ms": 1987
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 60520,
+      "end_ms": 61570,
+      "duration_ms": 1050
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 71490,
+      "end_ms": 73180,
+      "duration_ms": 1690
+    },
+    {
+      "tool": "click_node",
+      "start_ms": 71490,
+      "end_ms": 72282,
+      "duration_ms": 792
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 72287,
+      "end_ms": 73180,
+      "duration_ms": 893
+    }
+  ],
+  "native_union_ms": 10515,
+  "top_level_calls": 6,
+  "inter_call_gaps_ms": [
+    9716,
+    12563,
+    9329,
+    9749,
+    9919
+  ],
+  "median_gap_ms": 9749,
+  "limitation": "Single exploratory run. Native log intervals do not separate inference, host dispatch/review, gateway, browser or network delays."
+}

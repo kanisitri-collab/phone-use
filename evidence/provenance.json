@@ -1,0 +1,104 @@
+{
+  "scope": "Allowlisted derivation from private working evidence. Raw source records/transcripts are intentionally not redistributed. Hashes identify the retained originals, not independently reproducible host runs.",
+  "excluded": "Credentials, endpoints, account/device/conversation identifiers, absolute personal paths, authenticated screenshots, APKs, raw logs, private transcripts and archives.",
+  "sources": [
+    {
+      "record": "native-astra-guided-sequence-check.json",
+      "sha256": "6134117435d583101fd78102b2c97743e823028509fa3bfc408e37bdee318e94"
+    },
+    {
+      "record": "timing-after-update.json",
+      "sha256": "45fe19c84df895763d4e5ef4c37b6513598839b1decd2ec0093b6a49f78c3455"
+    },
+    {
+      "record": "chatgpt-task-timing.json",
+      "sha256": "8304da3f309382926ed9c0271859b970e21d3880bcdb61001277cc5bfc922438"
+    },
+    {
+      "record": "direct-task-timing.json",
+      "sha256": "480654e89feb14c511520cc9abac887566547b510f3f4cb8d9a6835363e46fca"
+    },
+    {
+      "record": "browser-task-timing.json",
+      "sha256": "bd91edd38ffd3ad1aa02bc43b441a1d7d72e9ae879184c19bfc57ebb2a6969e6"
+    },
+    {
+      "record": "plugin-settings.json",
+      "sha256": "dd60ba67eaf7bb5281ca57ea50c68c01fe260fcacc80f3fe1de55a5d4fd5884e"
+    },
+    {
+      "record": "transport-samples.json",
+      "sha256": "4b4cd09f01f16aad2f37ad56575e9f93e8a75d22ca293632bdeb4f6cca41d593"
+    },
+    {
+      "record": "viewer-transport.json",
+      "sha256": "1e61e1e92c574105d0125dbc63ea96c45127525a8cd231394e66d205d2b0ba1f"
+    },
+    {
+      "record": "jvm-full-beta4.json",
+      "sha256": "64f2fe25016204f3d91c91bf4933a37f32f1b31e050ce6072ac28ffa879dc28d"
+    },
+    {
+      "record": "jvm-focused-beta5.json",
+      "sha256": "7a71d35ea32e77607ee97706b12d9fda3b550176f871cc2ce54a582eea5db692"
+    },
+    {
+      "record": "jvm-focused-beta6.json",
+      "sha256": "46108ee3f6e6118cb05eac7489c10c374444793d94d43cff7a01e0e25d9923cf"
+    },
+    {
+      "record": "jvm-focused-beta8.json",
+      "sha256": "3476a236307fb01d2388346a25f123d7a9afd8f97ce33bf3548b2006bd01885b"
+    },
+    {
+      "record": "jvm-focused-beta9.json",
+      "sha256": "148b5c04b4752717bbe6cd7dfc64646f36553241457087ca5e989f5b02ddaf53"
+    },
+    {
+      "record": "jvm-focused-beta10.json",
+      "sha256": "12acbf30c7f1e0c36f1430b12462a7b0f9913612a79ce9d82ff6878df52ae862"
+    },
+    {
+      "record": "stale-node-probe-initial-beta1.json",
+      "sha256": "e5896d5ae3891fe8fbcd386e9929e7e12203df9d5f4e64bf049f1b903eb6ddbf"
+    },
+    {
+      "record": "stale-node-probe.json",
+      "sha256": "7d9aedc9ebfb7337c607c177464c68e2c1a1a8c8a4220bde0bc19024c98d3d45"
+    },
+    {
+      "record": "lost-response-result.json",
+      "sha256": "a22912159441c434d95d5ea2658c6a6efe909a845d70b102d8ab23502b1955a4"
+    },
+    {
+      "record": "stopped-reboot-result.json",
+      "sha256": "1cac57fb38fe3e76765a75c347425623c6ded18ddefb8b7beeeadd8b128b4943"
+    },
+    {
+      "record": "capture-result.json",
+      "sha256": "73b9e3e99769e3cfebc35a49a7f50b7b2a256ee29d3ca19843a6561fb16c0e8b"
+    },
+    {
+      "record": "status.json",
+      "sha256": "096e726c8147ab510fc3eba4a8441c234dee3b4a408ad3045ddf0b0f1953e301"
+    },
+    {
+      "record": "calculator-144.png",
+      "sha256": "d5c9ca3fc23f2ce6f10d3db16a90d231778736f8bd3094f22314252ed077c301",
+      "public_image": "images/calculator-144.png",
+      "pixels_changed": false
+    },
+    {
+      "record": "browser-clock-result.png",
+      "sha256": "f226c8e5b14764f33585b68d5349ae67f80f2b0338535705dd12904a45c38550",
+      "public_image": "images/clock-27-62.png",
+      "pixels_changed": false
+    },
+    {
+      "record": "20260914T084949425097Z-native-note-saved-1.jpg",
+      "sha256": "2e0cc394c74fb1cc616877c2c770cf3b8828acac1521ddc8689f982737b22163",
+      "public_image": "images/synthetic-note.jpg",
+      "pixels_changed": false
+    }
+  ]
+}

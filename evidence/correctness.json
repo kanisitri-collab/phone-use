@@ -1,0 +1,63 @@
+{
+  "changed_target": {
+    "before_fix": {
+      "node_id_unchanged": true,
+      "old_node_call_succeeded": true,
+      "changed_target_was_activated": true,
+      "stale_action_rejected": false
+    },
+    "after_fix": {
+      "node_id_unchanged": false,
+      "old_node_call_succeeded": false,
+      "changed_target_was_activated": false,
+      "stale_action_rejected": true
+    }
+  },
+  "lost_response": {
+    "synthetic_counter": {
+      "before": 0,
+      "after": 1
+    },
+    "action_calls": 1,
+    "upstream_action_status": 200,
+    "dropped_after_action_success": true,
+    "client_saw_action_success": false,
+    "action_replayed": false,
+    "passed": true
+  },
+  "stopped_reboot": {
+    "auto_start_on_boot": false,
+    "explicit_native_stop": true,
+    "kernel_boot_changed": true,
+    "stopped_after_boot": true,
+    "normal_activity_reopen_started_control": false,
+    "explicit_restart_restored_local_mcp": true,
+    "passed": true
+  },
+  "protected_capture": {
+    "api": 36,
+    "isAccessibilityTool": false,
+    "classification": "Visually verified: FLAG_SECURE redacts app pixels while exposed accessibility text remains; accessibilityDataSensitive filters marked descendants from the semantic tree but does not itself redact screenshot pixels.",
+    "passed": true,
+    "visual_verification": {
+      "secure_app_pixels_redacted": true,
+      "secure_annotation_boxes_remain": true,
+      "sensitive_labels_visible_in_ordinary_screenshot": true,
+      "initial_splash_sample_excluded": true
+    }
+  },
+  "beta10_update": {
+    "native_server_running": true,
+    "existing_native_bearer_still_works": true,
+    "chatgpt_pairing_preserved": true,
+    "operator_route_update_completed": true,
+    "new_chatgpt_oauth_pairing_needed": false,
+    "same_chatgpt_connection_task_passed": true
+  },
+  "limitations": [
+    "These are historical selected outcomes, not a fresh device matrix.",
+    "Lost-response recovery is not an exactly-once delivery guarantee.",
+    "Stop/reboot used disabled auto-start; enabled auto-start and OEM variants remain distinct.",
+    "The retained beta10 pairing depended on an operator route update."
+  ]
+}

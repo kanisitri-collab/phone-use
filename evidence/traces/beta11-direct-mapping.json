@@ -1,0 +1,170 @@
+{
+  "experiment": "beta11-direct-mapping",
+  "date": "2026-09-15",
+  "model": "Astra",
+  "effort": "Light",
+  "speed": "Standard",
+  "ui_displayed_seconds": 129,
+  "boundary": "Relative to Send; instruction to return one action plus image in run_actions. No competing operator MCP calls.",
+  "outcome": {
+    "reported": 25.45,
+    "observed": 25.47,
+    "paused": true,
+    "passed": false,
+    "failure": "Exact final value differed; control completed."
+  },
+  "records": [
+    {
+      "tool": "run_actions",
+      "start_ms": 22801,
+      "end_ms": 23562,
+      "duration_ms": 761
+    },
+    {
+      "tool": "list_apps",
+      "start_ms": 22801,
+      "end_ms": 23166,
+      "duration_ms": 365
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 23168,
+      "end_ms": 23562,
+      "duration_ms": 394
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 36755,
+      "end_ms": 37609,
+      "duration_ms": 854
+    },
+    {
+      "tool": "open_app",
+      "start_ms": 36755,
+      "end_ms": 36845,
+      "duration_ms": 90
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 36846,
+      "end_ms": 37608,
+      "duration_ms": 762
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 49128,
+      "end_ms": 49387,
+      "duration_ms": 259
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 49128,
+      "end_ms": 49192,
+      "duration_ms": 64
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 49193,
+      "end_ms": 49386,
+      "duration_ms": 193
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 61022,
+      "end_ms": 61832,
+      "duration_ms": 810
+    },
+    {
+      "tool": "tap",
+      "start_ms": 61022,
+      "end_ms": 61086,
+      "duration_ms": 64
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 61088,
+      "end_ms": 61831,
+      "duration_ms": 743
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 73377,
+      "end_ms": 73626,
+      "duration_ms": 249
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 73377,
+      "end_ms": 73424,
+      "duration_ms": 47
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 73425,
+      "end_ms": 73625,
+      "duration_ms": 200
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 87019,
+      "end_ms": 87380,
+      "duration_ms": 361
+    },
+    {
+      "tool": "tap",
+      "start_ms": 87020,
+      "end_ms": 87094,
+      "duration_ms": 74
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 87094,
+      "end_ms": 87379,
+      "duration_ms": 285
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 97659,
+      "end_ms": 99572,
+      "duration_ms": 1913
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 112087,
+      "end_ms": 113046,
+      "duration_ms": 959
+    },
+    {
+      "tool": "click_node",
+      "start_ms": 112087,
+      "end_ms": 112643,
+      "duration_ms": 556
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 112644,
+      "end_ms": 113046,
+      "duration_ms": 402
+    },
+    {
+      "tool": "get_screen_state",
+      "start_ms": 126833,
+      "end_ms": 126908,
+      "duration_ms": 75
+    }
+  ],
+  "native_union_ms": 6241,
+  "top_level_calls": 9,
+  "inter_call_gaps_ms": [
+    13193,
+    11519,
+    11635,
+    11545,
+    13393,
+    10279,
+    12515,
+    13787
+  ],
+  "median_gap_ms": 12075.0,
+  "limitation": "Single exploratory run. Native log intervals do not separate inference, host dispatch/review, gateway, browser or network delays."
+}

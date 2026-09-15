@@ -1,0 +1,14 @@
+{
+  "cloudflared": {
+    "repository": "https://github.com/cloudflare/cloudflared.git",
+    "commit": "66587173e2cd5b2ea6d495e97aec6551e5e18c30",
+    "path": "vendor/cloudflared",
+    "license": "Apache-2.0"
+  },
+  "ngrok-java": {
+    "repository": "https://github.com/danielealbano/ngrok-java.git",
+    "commit": "f7f662ae3c9fddda282118a287bb94ad877d61e6",
+    "path": "vendor/ngrok-java",
+    "license": "Apache-2.0 OR MIT"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "copied_source_files": 612,
+  "changed_or_new_from_upstream": 88,
+  "modules": [
+    "app",
+    "privacy",
+    "privacy-benchmark",
+    "compose-test-app",
+    "e2e-tests"
+  ],
+  "tool_hint_entries": 60,
+  "accessibility_configs": 1,
+  "network_used": false,
+  "android_rebuild": false,
+  "jvm_tests_run": false,
+  "device_operations": false
+}

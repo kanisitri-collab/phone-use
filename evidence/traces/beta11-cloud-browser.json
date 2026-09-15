@@ -1,0 +1,133 @@
+{
+  "experiment": "beta11-cloud-browser",
+  "date": "2026-09-15",
+  "model": "Astra",
+  "effort": "Light",
+  "speed": "Standard",
+  "ui_displayed_seconds": 120,
+  "boundary": "Relative to credential submission; UI120s after continuation, excludes substantial first-use site access/sign-in setup. No competing operator MCP calls in this phase.",
+  "outcome": {
+    "reported": 27.62,
+    "observed": 27.62,
+    "paused": true,
+    "passed": true
+  },
+  "records": [
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 4550,
+      "end_ms": 5024,
+      "duration_ms": 474
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 30094,
+      "end_ms": 31051,
+      "duration_ms": 957
+    },
+    {
+      "tool": "open_app",
+      "start_ms": 30094,
+      "end_ms": 30378,
+      "duration_ms": 284
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 30381,
+      "end_ms": 31051,
+      "duration_ms": 670
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 40663,
+      "end_ms": 40801,
+      "duration_ms": 138
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 51910,
+      "end_ms": 52295,
+      "duration_ms": 385
+    },
+    {
+      "tool": "tap",
+      "start_ms": 51911,
+      "end_ms": 51979,
+      "duration_ms": 68
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 51979,
+      "end_ms": 52293,
+      "duration_ms": 314
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 63856,
+      "end_ms": 63958,
+      "duration_ms": 102
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 78489,
+      "end_ms": 78983,
+      "duration_ms": 494
+    },
+    {
+      "tool": "tap",
+      "start_ms": 78489,
+      "end_ms": 78574,
+      "duration_ms": 85
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 78575,
+      "end_ms": 78982,
+      "duration_ms": 407
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 91507,
+      "end_ms": 91987,
+      "duration_ms": 480
+    },
+    {
+      "tool": "tap",
+      "start_ms": 106110,
+      "end_ms": 106296,
+      "duration_ms": 186
+    },
+    {
+      "tool": "run_actions",
+      "start_ms": 106111,
+      "end_ms": 106773,
+      "duration_ms": 662
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 106297,
+      "end_ms": 106772,
+      "duration_ms": 475
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 118448,
+      "end_ms": 118656,
+      "duration_ms": 208
+    }
+  ],
+  "native_union_ms": 3901,
+  "top_level_calls": 9,
+  "inter_call_gaps_ms": [
+    25070,
+    9612,
+    11109,
+    11561,
+    14531,
+    12524,
+    14124,
+    11675
+  ],
+  "median_gap_ms": 12099.5,
+  "limitation": "Single exploratory run. Native log intervals do not separate inference, host dispatch/review, gateway, browser or network delays."
+}

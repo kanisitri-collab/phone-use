@@ -1,0 +1,19 @@
+{
+  "generator": "tools/render_figures.py",
+  "rendering": "Self-contained SVG with standard-library vector primitives; no generated research evidence.",
+  "inputs": [
+    {
+      "path": "evidence/capture-pair.json",
+      "sha256": "d78749b0f2cf4ed2a7778217532d9337ca4a4384e2d8286d409520a334c2dddb"
+    },
+    {
+      "path": "evidence/traces/beta11-clean-clock.json",
+      "sha256": "77c06038b4b9717c5f8c2692d70407b21c9062ad06ac572d35d9d192de95d97c"
+    }
+  ],
+  "outputs": [
+    "docs/assets/capture-and-task.svg",
+    "docs/assets/request-timeline.svg"
+  ],
+  "conditions": "One local capture pair and one separate beta11 Clock run. Gaps/residual are not attributed to inference alone."
+}

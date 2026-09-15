@@ -1,0 +1,78 @@
+{
+  "counts_include_flavor_repetitions": true,
+  "runs": [
+    {
+      "build": "beta4",
+      "scope": "full attempted suite",
+      "totals": {
+        "tests": 4728,
+        "failures": 2,
+        "errors": 0,
+        "skipped": 5,
+        "passed": 4721
+      },
+      "note": "Two missing-ngrok-credential setup failures and five optional privacy-model skips."
+    },
+    {
+      "build": "beta5",
+      "scope": "focused suite",
+      "totals": {
+        "tests": 414,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 414
+      },
+      "note": "Historical build-specific result; not a beta11 or public-export full-suite rerun."
+    },
+    {
+      "build": "beta6",
+      "scope": "focused suite",
+      "totals": {
+        "tests": 262,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 262
+      },
+      "note": "Historical build-specific result; not a beta11 or public-export full-suite rerun."
+    },
+    {
+      "build": "beta8",
+      "scope": "focused suite",
+      "totals": {
+        "tests": 322,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 322
+      },
+      "note": "Historical build-specific result; not a beta11 or public-export full-suite rerun."
+    },
+    {
+      "build": "beta9",
+      "scope": "focused suite",
+      "totals": {
+        "tests": 154,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 154
+      },
+      "note": "Historical build-specific result; not a beta11 or public-export full-suite rerun."
+    },
+    {
+      "build": "beta10",
+      "scope": "focused suite",
+      "totals": {
+        "tests": 164,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "passed": 164
+      },
+      "note": "Historical build-specific result; not a beta11 or public-export full-suite rerun."
+    }
+  ],
+  "beta11": "FOSS debug assemble succeeded and emulator trials ran; no new full or focused JVM suite claimed."
+}

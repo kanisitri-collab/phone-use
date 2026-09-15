@@ -1,0 +1,22 @@
+{
+  "name": "phone-use",
+  "version": "0.1.0",
+  "description": "Operate an authorized Android phone through its connected MCP companion.",
+  "author": {
+    "name": "anotb"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Phone Use",
+    "shortDescription": "Use your Android apps from ChatGPT.",
+    "longDescription": "Phone Use guides ChatGPT through an authorized Android MCP connection, using current screen state, visible actions, and verified results. Requires an Android companion and a connected MCP endpoint.",
+    "developerName": "anotb",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Use my phone to help me finish a task across apps.",
+      "Check the current screen on my connected Android phone.",
+      "Help me troubleshoot a setting on my phone."
+    ]
+  }
+}

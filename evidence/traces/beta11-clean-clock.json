@@ -1,0 +1,92 @@
+{
+  "experiment": "beta11-clean-clock",
+  "date": "2026-09-15",
+  "model": "Astra",
+  "effort": "Light",
+  "speed": "Standard",
+  "ui_displayed_seconds": 100,
+  "boundary": "Relative to Send; clean capture and optional semantic controls. No competing operator MCP calls.",
+  "outcome": {
+    "reported": 14.9,
+    "observed": 14.9,
+    "paused": true,
+    "passed": true
+  },
+  "records": [
+    {
+      "tool": "list_apps",
+      "start_ms": 20474,
+      "end_ms": 21041,
+      "duration_ms": 567
+    },
+    {
+      "tool": "open_app",
+      "start_ms": 29999,
+      "end_ms": 30005,
+      "duration_ms": 6
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 36319,
+      "end_ms": 36399,
+      "duration_ms": 80
+    },
+    {
+      "tool": "find_nodes",
+      "start_ms": 46327,
+      "end_ms": 46348,
+      "duration_ms": 21
+    },
+    {
+      "tool": "tap",
+      "start_ms": 58367,
+      "end_ms": 58423,
+      "duration_ms": 56
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 63408,
+      "end_ms": 63565,
+      "duration_ms": 157
+    },
+    {
+      "tool": "tap",
+      "start_ms": 72848,
+      "end_ms": 72915,
+      "duration_ms": 67
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 77586,
+      "end_ms": 77972,
+      "duration_ms": 386
+    },
+    {
+      "tool": "tap",
+      "start_ms": 87692,
+      "end_ms": 87805,
+      "duration_ms": 113
+    },
+    {
+      "tool": "capture_screenshot",
+      "start_ms": 92340,
+      "end_ms": 92400,
+      "duration_ms": 60
+    }
+  ],
+  "native_union_ms": 1513,
+  "top_level_calls": 10,
+  "inter_call_gaps_ms": [
+    8958,
+    6314,
+    9928,
+    12019,
+    4985,
+    9283,
+    4671,
+    9720,
+    4535
+  ],
+  "median_gap_ms": 8958,
+  "limitation": "Single exploratory run. Native log intervals do not separate inference, host dispatch/review, gateway, browser or network delays."
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-09-15",
+  "method": "One pair on the same settled screen through local native MCP, clean first; no repeated distribution.",
+  "samples": [
+    {
+      "variant": "clean",
+      "tool": "capture_screenshot",
+      "elapsed_ms": 208.0,
+      "response_bytes": 200112,
+      "image_bytes": 149359,
+      "text_characters": 564,
+      "mime_type": "image/jpeg"
+    },
+    {
+      "variant": "combined",
+      "tool": "get_screen_state",
+      "elapsed_ms": 1245.1,
+      "response_bytes": 158146,
+      "image_bytes": 64847,
+      "text_characters": 67753,
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "image_dimensions": {
+    "clean": [
+      1080,
+      2400
+    ],
+    "combined": [
+      315,
+      700
+    ]
+  },
+  "limitation": "Content and image dimensions differ. This is a local observation comparison, not a task-level speedup. Authenticated screen images are excluded."
+}
