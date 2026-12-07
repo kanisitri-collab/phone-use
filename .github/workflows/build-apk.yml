@@ -1,0 +1,60 @@
+name: Build Phone Use APK
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Verify source
+        run: python3 android/scripts/validate-research-export.py
+
+      - uses: actions/checkout@v7
+        with:
+          repository: cloudflare/cloudflared
+          ref: 66587173e2cd5b2ea6d495e97aec6551e5e18c30
+          path: android/vendor/cloudflared
+          persist-credentials: false
+
+      - uses: actions/checkout@v7
+        with:
+          repository: danielealbano/ngrok-java
+          ref: f7f662ae3c9fddda282118a287bb94ad877d61e6
+          path: android/vendor/ngrok-java
+          persist-credentials: false
+
+      - name: Prepare Android tools
+        run: |
+          JAVA_HOME="$JAVA_HOME_21_X64" "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-37" "build-tools;36.0.0" "build-tools;37.0.0" "ndk;27.2.12479018"
+          rustup toolchain install 1.98.1 --profile minimal \
+            --target aarch64-linux-android --target x86_64-linux-android
+
+      - name: Build APK
+        working-directory: android
+        env:
+          GOTOOLCHAIN: go1.25.6
+          RUSTUP_TOOLCHAIN: "1.98.1"
+        run: |
+          export JAVA_HOME="$JAVA_HOME_17_X64"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          make NDK_ROOT="$ANDROID_HOME/ndk/27.2.12479018" compile-cloudflared
+          go clean -cache
+          make NDK_ROOT="$ANDROID_HOME/ndk/27.2.12479018" compile-ngrok-native
+          sh ./gradlew --no-daemon --max-workers=2 \
+            -PVERSION_NAME=0.0.0-research+16f39717 -PVERSION_CODE=20000016 \
+            :app:assembleFossDebug
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Phone-Use-APK
+          path: android/app/build/outputs/apk/foss/debug/app-foss-debug.apk
+          if-no-files-found: error
