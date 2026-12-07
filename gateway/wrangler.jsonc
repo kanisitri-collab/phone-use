@@ -21,7 +21,7 @@
     "MANAGED_ENROLLMENT_TICKETS_JSON": "[]",
     "CLOUDFLARE_API_ORIGIN": "https://api.cloudflare.com"
   },
-  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "local-oauth-only" }],
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "681efaa2f916493bb80563ce3607f593" }],
   "durable_objects": {
     "bindings": [
       { "name": "DEVICES", "class_name": "DeviceState" },
